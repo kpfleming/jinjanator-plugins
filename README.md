@@ -354,6 +354,15 @@ Some examples:
 Note that the function *must* be named `plugin_extensions`; it is the
 second part of the 'magic' mechanism mentioned above.
 <!-- fancy-readme end -->
+## Release notes
+
+To prepare a release, manually run the **Prepare release** GitHub Actions workflow
+with the new version number. It updates the changelog on `main`, commits the
+changes, pushes the commit and version tag, and creates a draft GitHub release
+containing the release notes. Publish the draft when it is ready.
+
+To print a release's changelog section, run
+`workflow-support/extract_changelog.pl 26.3.0` from the repository.
 
 ## Chat
 
